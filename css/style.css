@@ -1,0 +1,132 @@
+body {
+    background:black;
+    color:white;
+}
+
+form {
+    border: 2px solid gray;
+    background: dimgray;
+    width: 15%;
+    padding: 10px;
+    margin: 10px;
+    box-sizing: border-box;
+    min-width: fit-content;
+}
+
+input {
+    width: 90%;
+    background: darkgray;
+    color: white;
+    border: 1px solid gray;
+}
+
+label.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.ui-tabs-active {
+    background: teal !important;
+}
+
+#tabs {
+    background: black !important;
+    border: 1px solid gray;
+}
+
+.ui-tabs-nav {
+    background: black !important;
+    border-bottom: 1px solid gray;
+    padding: 0 5px;
+    display: flex;
+}
+
+
+.ui-tabs .ui-tabs-nav li {
+    background: black;
+    border: 1px solid gray;
+    margin-right: 5px;
+}
+
+
+.ui-tabs .ui-tabs-nav li.ui-tabs-active {
+    background: teal !important;
+    border: 1px solid teal;
+}
+
+.ui-tabs .ui-tabs-nav li a {
+    color: white !important;
+}
+
+.ui-tabs .ui-tabs-nav li:hover {
+    background: black;
+}
+
+.ui-tabs-panel {
+    background: black;
+    color: white;
+    border-top: none;
+    max-height: 500px;
+    overflow: auto;
+    padding: 10px;
+}
+
+table {
+    border: 3px solid gray;
+    margin: 2px;
+    padding: 3px;
+    background: black;
+}
+
+td {
+    border: 1px solid gray;
+    padding: 8px;
+    text-align: center;
+}
+
+table tr:nth-child(1) {
+    top: 0;
+    position: sticky;
+    color: white;
+    background-color: black;
+}
+
+
+table td:nth-child(1) {
+    left: 0;
+    position: sticky;
+    color: white;
+    background-color: black;
+}
+
+.tab-list {
+    background:black;
+    width:fit-content
+}
+
+
+.close-tab {
+    color: red;
+    padding-right: 20px !important;
+    font-weight: bold;
+}
+
+.close-tab:hover {
+    color: yellow;
+}
+
+.ui-slider {
+    margin: 5px;
+    background: darkgray;
+    border-radius: 10px;
+}
+
+.ui-slider-handle {
+    background: teal !important;
+    border: none !important;
+}
+
+.ui-slider-handle:hover {
+    transform: scale(1.1);
+}

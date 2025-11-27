@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!--
+File: index.html
+GUI Assignment: Dynamic Multiplication Table Part 2
+Antonio Hbaiter, University of Massachusetts Lowell Computer Science, antonio_hbaiter@student.uml.edu
+Copyright (c) 2025 by Antonio. All rights reserved. May be freely copied or excerpted for educational purposes with credit to the author.
+created by AH on 11/26/2025
+-->
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Multiplication Table</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="javascript/script.js"></script>
+  </head>
+  <body>
+    <h1>Dynamic Multiplication Table</h1>
+    <form>
+        <label for="mcv">Minimum Column Value</label><br>
+        <input type="number" id="mcv" name="mcv" value="0"><br>
+        <div id="mcv-slider" style="width: 300px;"></div><br>
+
+        <label for="xcv">Maximum Column Value</label><br>
+        <input type="number" id="xcv" name="xcv" value="0"><br>
+        <div id="xcv-slider" style="width: 300px;"></div><br>
+        
+        <label for="mrv">Minimum Row Value</label><br>
+        <input type="number" id="mrv" name="mrv" value="0"><br>
+        <div id="mrv-slider" style="width: 300px;"></div><br>
+        
+        <label for="xrv">Maximum Row Value</label><br>
+        <input type="number" id="xrv" name="xrv" value="0"><br><br>
+        <div id="xrv-slider" style="width: 300px;"></div><br>
+        
+        <button id="genButton" type="submit">Generate</button>
+    </form>
+    
+    <button id="close-selected-tabs">Close Selected Tabs</button>
+
+    <div id="tabs">
+    <ul id="tab-list"></ul>
+    </div>
+    
+
+  </body>
+
+</html>
